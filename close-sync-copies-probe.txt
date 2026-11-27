@@ -1,0 +1,1 @@
+throwaway probe of close-sync-copies.yml
